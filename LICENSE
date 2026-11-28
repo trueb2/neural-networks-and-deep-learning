@@ -1,0 +1,27 @@
+The book content in this repository — including the text, figures,
+equations, and the typographic arrangement derived from them — is
+Copyright © Michael A. Nielsen, and is licensed under the Creative
+Commons Attribution-NonCommercial 3.0 Unported License (CC BY-NC 3.0).
+
+You are free to copy, share, and adapt this work for non-commercial
+purposes, provided you give appropriate credit to the original author.
+The original work is:
+
+    Michael A. Nielsen, "Neural Networks and Deep Learning",
+    Determination Press, 2015.
+    http://neuralnetworksanddeeplearning.com
+
+The full license text is available at:
+
+    https://creativecommons.org/licenses/by-nc/3.0/legalcode
+
+A human-readable summary is available at:
+
+    https://creativecommons.org/licenses/by-nc/3.0/
+
+The conversion scripts in scripts/, along with the Typst source and
+other files added for this typeset edition, are offered under the same
+CC BY-NC 3.0 terms.
+
+This edition is unofficial and is not endorsed by the author.
+Commercial use is not permitted.

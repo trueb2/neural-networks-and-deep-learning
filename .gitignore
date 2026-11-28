@@ -1,0 +1,22 @@
+# Compiled PDF (published as a GitHub Release, not in the tree)
+*.pdf
+
+# Conversion scratch and intermediates
+tmp/
+previews/
+html/
+clean/
+movies/
+
+# Leftover capture artifacts not needed to compile
+assets/
+images/play.png
+widgets/log.txt
+widgets/report_*.json
+widgets/chap*.png
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+*.swp
+*~
