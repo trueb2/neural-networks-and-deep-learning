@@ -1,6 +1,3 @@
-# Compiled PDF (published as a GitHub Release, not in the tree)
-*.pdf
-
 # Conversion scratch and intermediates
 tmp/
 previews/

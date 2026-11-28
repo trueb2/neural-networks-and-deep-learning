@@ -7,6 +7,8 @@ This repository contains a printable Typst edition of the online book,
 converted from an archived snapshot of the site. It is a non-commercial
 adaptation and is not endorsed by the author.
 
+**[Download the PDF](https://github.com/trueb2/neural-networks-and-deep-learning/raw/main/neural-networks-and-deep-learning.pdf)** (272 pages, 7.8 MB)
+
 - Original book: <http://neuralnetworksanddeeplearning.com>
 - Archive snapshot used for this edition:
   <https://web.archive.org/web/20260808075217/http://neuralnetworksanddeeplearning.com/chap1.html>
@@ -15,8 +17,7 @@ adaptation and is not endorsed by the author.
 
 The compiled PDF is 272 pages, with a clickable table of contents. All
 116 numbered equations keep their original numbers, including (BP1)
-through (BP4). A prebuilt PDF is attached to the
-[Releases](../../releases) page of this repository.
+through (BP4).
 
 ## Building
 
